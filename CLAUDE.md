@@ -8,8 +8,7 @@ Flutter pharmacy app: registration, browsing the catalog, ordering with server-p
 AXIL-REP is the production system built from the MedicalTech V1 prototype. It has five repositories sharing one Plane project `axil-rep` (identifier `AXILR`): axil-rep-FE, axil-rep-BE, axil-rep-DB, axil-rep-Mobile, axil-rep-Mobile-ph. This is `axil-rep-Mobile-ph`; the others are: axil-rep-FE, axil-rep-BE, axil-rep-DB, axil-rep-Mobile.
 
 ## Approved technology stack
-Flutter (Dart). Flutter/Dart versions, state management, secure storage, map picker, camera/gallery and push packages are NOT yet approved.
-Only the baseline above is approved. Never add a dependency, framework or version that is not listed as approved in `docs/STACK.md`. If a task needs something unapproved, stop and ask.
+Decisions D1-D7 and the technology table are in `docs/STACK.md`; that file is the source of truth and it marks what is decided, what is only proposed, and which versions are verified. Pin the exact versions of any package in the scaffold task from the package manager, never from memory. Do not add a dependency, framework or version that `docs/STACK.md` does not list. If a task needs something unapproved, stop and ask.
 
 ## Architecture
 Online-first thin client. All price figures shown (product discount, cash, special, points) come from a BE price preview; the app never computes authoritative totals. Out-of-stock lines are shown as Pre-order and placed as a separate pre-order. A pharmacy may have several orders in flight and saved carts. Rejected pharmacies see the rejection reason when they sign in. Branding and locales come from BE config; no company is hard-coded.
